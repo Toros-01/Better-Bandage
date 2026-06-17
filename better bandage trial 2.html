@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Better Bandage - Painless & Waterproof Protection</title>
+    <style>
+        :root {
+            --primary: #007A5E;
+            --primary-light: #E6F2ED;
+            --text-dark: #2B2B2B;
+            --text-light: #555555;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #FAFAFA;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo-placeholder {
+            width: 80px;
+            height: 80px;
+            background-color: var(--primary-light);
+            border: 3px solid var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            letter-spacing: -0.5px;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            font-style: italic;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Container Grid Layout */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Layouts */
+        section {
+            background: var(--white);
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--primary-light);
+            padding-bottom: 8px;
+        }
+
+        p {
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        /* Features Bullet Grid */
+        .features-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .features-list li {
+            background: var(--primary-light);
+            padding: 15px;
+            border-radius: 8px;
+            color: var(--primary);
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        .features-list li::before {
+            content: "✓";
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section containing Title, Logo and Core Subtitle Features -->
+    <header>
+        <div class="logo-placeholder">BB</div>
+        <h1>Better Bandage</h1>
+        <p class="tagline">Waterproof, anti-biotic protection that prevents painful hair removal.</p>
+    </header>
+
+    <div class="container">
+        <!-- About Us Section directly beneath the header items -->
+        <section id="about-us">
+            <h2>About Us</h2>
+            <p>Our goal is to wound your wounds with the perfect product, while keeping you safe and sound, as well as making it available anywhere anytime.</p>
+            <p>Have you ever put on a band-aid feeling that it would make you feel better? Well if so, then you will know peeling them off can leave you in pain, which is why we have designed a painless bandage.</p>
+        </section>
+
+        <!-- Company Origins Section -->
+        <section id="history">
+            <h2>How We Were Founded</h2>
+            <p>We were all taking a run in a local park when all of us tripped over a massive stump.</p>
+        </section>
+
+        <!-- Product Value Proposition Grid -->
+        <section id="product-benefits">
+            <h2>Our Solution</h2>
+            <p>We actively focus on eliminating the standard everyday issues found in traditional first-aid care by providing a safe, painless, and highly defensive skin barrier.</p>
+            <ul class="features-list">
+                <li>100% Waterproof Defense</li>
+                <li>Painless Removal Process</li>
+                <li>Integrated Anti-Biotic Properties</li>
+                <li>Safe & Child Friendly Materials</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Better Bandage. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
